@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejercicio 09</title>
+</head>
+<body>
+    <script>
+        // Solicitar el nombre del usuario
+        const nombre = prompt("Por favor, ingresá tu nombre:");
+
+        // Mostrar mensaje de bienvenida
+        alert(`Hola  ${nombre} bienvenido a Programación Visual!`);
+
+        // tipo date
+        //let fecha = new Date(2026,3,16);
+        //alert(fecha);
+
+//function mostrarFechaLocal() {
+const mostrarFechaLocal = () => {
+    const hoy = new Date();
+    
+    // 'es-ES' fuerza el formato día/mes/año (estándar en español)
+    const opciones = { day: '2-digit', month: '2-digit', year: 'numeric' };
+    const fechaLocal = hoy.toLocaleDateString('es-ES', opciones);
+    
+    alert(`Fecha con toLocaleDateString: ${fechaLocal}`);
+}
+
+// Ejecutar ejemplo
+mostrarFechaLocal();
+
+
+/* 
+const numeros = [10, 20, 30, 40];
+console.log("Array original:", numeros);
+
+// 1. .map() -> Transformación
+const dobles = numeros.map(n => n * 2);
+console.log("Map (Dobles):", dobles); // [20, 40, 60, 80]
+
+
+// 2. .find() -> Búsqueda
+const encontrado = numeros.find(n => n > 25);
+console.log("Find (Primero > 25):", encontrado); // 30
+
+
+// 3. .push() -> Modificación (Mutable)
+numeros.push(50);
+console.log("Push (Agregamos 50):", numeros); // [10, 20, 30, 40, 50]
+
+
+// 4. .reduce() -> Acumulación
+const sumaTotal = numeros.reduce((acumulador, actual) => {
+    return acumulador + actual;
+}, 0);
+
+console.log("Reduce (Suma total):", sumaTotal); // 150 */
+
+    </script>
+</body>
+</html>
